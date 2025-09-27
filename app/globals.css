@@ -3,6 +3,14 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  --tomato: #FE4A49;
+  --white: #FFFFFF;
+  --white-seasalt: #F8F8F9;
+  --black: #1D1E2C;
+  --azure-darker: #0F4D96;
+  --azure: #007BFF;
+  --green: #31E981;
 }
 
 @theme inline {
